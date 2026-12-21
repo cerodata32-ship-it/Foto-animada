@@ -1,0 +1,1 @@
+Foto animada para samsung 🤗 solo para modelos como el a17 a15 a16 y posiblemente a24 y otros modelos que sean conpatibles este modulo funciona con root y sin root esta aplicacion esta creada por mi unicamente por mi no hay otro desarrolador de por medio
